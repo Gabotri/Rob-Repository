@@ -31,7 +31,7 @@ local Player = Players.LocalPlayer
 
 -- Variáveis de Controle do Voo (Baseado na sua referência)
 local flyEnabled = false
-local flySpeed = 50
+local flySpeed = 64
 local flyBodyGyro = nil
 local flyBodyVel = nil
 local flyLoopConnection = nil -- Equivalente ao activeConnections["FlyLoop"]
@@ -173,7 +173,7 @@ end
 UserInputService.InputBegan:Connect(function(input, gameProcessed)
     if gameProcessed then return end
     
-    if input.KeyCode == Enum.KeyCode.F then
+    if input.KeyCode == Enum.KeyCode.L then
         if FlyToggleUI then
             local novoEstado = not flyEnabled
             FlyToggleUI:Set(novoEstado) -- Atualiza UI e dispara o Callback
